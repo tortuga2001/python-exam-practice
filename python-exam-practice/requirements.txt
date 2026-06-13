@@ -1,0 +1,2 @@
+# Only needed for 07_files_exceptions_datetime/alarm_clock.py
+pygame
